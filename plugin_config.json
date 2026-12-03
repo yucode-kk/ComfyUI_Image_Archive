@@ -1,0 +1,6 @@
+{
+  "archive_config_path": "../ComfyUI_Archive_Tools_v2/config.json",
+  "auto_start_archiver": true,
+  "scan_interval_seconds": 30,
+  "workspace_mode": "overlay"
+}

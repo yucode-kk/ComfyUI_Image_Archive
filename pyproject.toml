@@ -1,0 +1,12 @@
+[project]
+name = "comfyui-image-archive"
+version = "1.1.0"
+description = "Browse and search archived ComfyUI outputs, workflows and prompts inside ComfyUI"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["Pillow"]
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "Image Archive"
+Icon = ""
